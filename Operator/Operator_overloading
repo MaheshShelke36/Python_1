@@ -1,0 +1,155 @@
+#1. Example: Addition (+) Operator
+
+class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+
+    def __add__(self, other):
+        return self.marks + other.marks
+
+s1 = Student("Mahesh", 80)
+s2 = Student("Rahul", 90)
+
+result = s1 + s2
+
+print("Total Marks:", result)
+
+#2. Example: Multiplication (*) Operator
+
+
+class Product:
+    def __init__(self, price, qty):
+        self.price = price
+        self.qty = qty
+
+    def __mul__(self, other):
+        return self.price * other.qty
+
+p1 = Product(100, 2)
+p2 = Product(1, 5)
+
+print("Total:", p1 * p2)
+
+#3. Example: Equality (==) Operator
+
+
+class Employee:
+    def __init__(self, eid):
+        self.eid = eid
+
+    def __eq__(self, other):
+        return self.eid == other.eid
+
+e1 = Employee(101)
+e2 = Employee(101)
+
+print(e1 == e2)
+
+#4. Subtraction ( - )
+
+
+class Student:
+    def __init__(self, marks):
+        self.marks = marks
+
+    def __sub__(self, other):
+        return self.marks - other.marks
+
+s1 = Student(90)
+s2 = Student(60)
+
+print("Difference:", s1 - s2)
+
+#.5. Division ( / )
+
+
+class Number:
+    def __init__(self, value):
+        self.value = value
+
+    def __truediv__(self, other):
+        return self.value / other.value
+
+n1 = Number(100)
+n2 = Number(5)
+
+print("Division:", n1 / n2)
+
+
+#6. Less than ( < )
+
+
+class Student:
+    def __init__(self, marks):
+        self.marks = marks
+
+    def __lt__(self, other):
+        return self.marks < other.marks
+
+s1 = Student(40)
+s2 = Student(70)
+
+print(s1 < s2)
+
+
+#7.Floor Division ( // )
+
+
+class Number:
+    def __init__(self, n):
+        self.n = n
+
+    def __floordiv__(self, other):
+        return self.n // other.n
+
+n1 = Number(25)
+n2 = Number(4)
+
+print(n1 // n2)
+
+#8. Modulus ( % )
+
+
+class Number:
+    def __init__(self, n):
+        self.n = n
+
+    def __mod__(self, other):
+        return self.n % other.n
+
+n1 = Number(20)
+n2 = Number(3)
+
+print(n1 % n2)
+
+#9.Power ( ** )
+
+
+class Number:
+    def __init__(self, n):
+        self.n = n
+
+    def __pow__(self, other):
+        return self.n ** other.n
+
+n1 = Number(2)
+n2 = Number(3)
+
+print(n1 ** n2)
+
+#10. Not Equal ( != )
+
+
+class Student:
+    def __init__(self, marks):
+        self.marks = marks
+
+    def __ne__(self, other):
+        return self.marks != other.marks
+
+s1 = Student(80)
+s2 = Student(90)
+
+print(s1 != s2)
+
